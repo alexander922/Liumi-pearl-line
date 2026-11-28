@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>Lumi Pearl Line — Find us</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #342d2a;
+      --muted: #817772;
+      --paper: #f7f3ed;
+      --card: rgba(255, 255, 255, 0.72);
+      --line: rgba(77, 62, 53, 0.12);
+      --accent: #a87968;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 18px;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 18% 12%, rgba(255,255,255,.9), transparent 38%),
+        radial-gradient(ellipse at 88% 82%, rgba(222,207,191,.45), transparent 34%),
+        var(--paper);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      width: min(100%, 430px);
+      text-align: center;
+    }
+
+    .mark {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 22px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(168, 121, 104, .35);
+      border-radius: 50%;
+      background: linear-gradient(145deg, #fff 8%, #eee4d8 52%, #d7c3b2);
+      box-shadow: 0 12px 35px rgba(89, 67, 53, .12), inset 0 2px 8px #fff;
+    }
+
+    .pearl {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 34% 27%, #fff 0 5%, #fff9ee 18%, #e8dccb 53%, #cbb8a4 78%, #f8f2e9 100%);
+      box-shadow: inset -5px -7px 12px rgba(113, 86, 66, .16), 0 3px 8px rgba(91, 69, 54, .12);
+    }
+
+    .eyebrow {
+      margin: 0 0 9px;
+      color: var(--accent);
+      font: 600 10px/1.4 Arial, sans-serif;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 9vw, 42px);
+      font-weight: 400;
+      letter-spacing: -.035em;
+    }
+
+    .handle {
+      margin: 9px 0 0;
+      color: var(--muted);
+      font: 13px/1.5 Arial, sans-serif;
+    }
+
+    .rule {
+      width: 42px;
+      height: 1px;
+      margin: 27px auto;
+      background: var(--accent);
+      opacity: .65;
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .link {
+      min-height: 62px;
+      padding: 0 19px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--ink);
+      text-align: left;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+      box-shadow: 0 5px 16px rgba(69, 53, 43, .035);
+      backdrop-filter: blur(8px);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+
+    .link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(168, 121, 104, .45);
+      box-shadow: 0 10px 24px rgba(69, 53, 43, .09);
+    }
+
+    .link:focus-visible {
+      outline: 3px solid rgba(168, 121, 104, .45);
+      outline-offset: 3px;
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      flex: 0 0 22px;
+      color: var(--accent);
+    }
+
+    .link-copy { flex: 1; }
+
+    .link-title {
+      display: block;
+      font: 600 14px/1.4 Arial, sans-serif;
+    }
+
+    .link-detail {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font: 12px/1.4 Arial, sans-serif;
+    }
+
+    .arrow {
+      color: #a99a8f;
+      font: 20px/1 Arial, sans-serif;
+    }
+
+    footer {
+      margin-top: 30px;
+      color: #9a8d83;
+      font: 10px/1.5 Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true"><div class="pearl"></div></div>
+
+    <p class="eyebrow">A little pearl of light</p>
+    <h1>Lumi Pearl Line</h1>
+    <p class="handle">@liumi_pearl_line</p>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <nav class="links" aria-label="Contact and social links">
+      <a class="link"
+         href="https://www.instagram.com/liumi_pearl_line?utm_source=qr&amp;jplx=Mmc3bjZlbmF4Y201"
+         target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="17.5" cy="6.8" r="1" fill="currentColor"/>
+        </svg>
+        <span class="link-copy">
+          <span class="link-title">Instagram</span>
+          <span class="link-detail">Follow along</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link" href="https://wa.me/393317729994" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z"
+                stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M9 8.5c.3-.5.6-.5.9-.5l.6 1.5c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.5 2 2.7 2.6l.6-.6c.2-.2.4-.3.7-.2l1.4.7c.3.1.4.4.3.7-.2.8-.9 1.4-1.8 1.4-2.6-.1-5.8-3.1-6-5.7 0-.5.5-1.1 1.3-1.2Z"
+                fill="currentColor"/>
+        </svg>
+        <span class="link-copy">
+          <span class="link-title">WhatsApp</span>
+          <span class="link-detail">+39 331 772 9994</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link" href="mailto:info@nataliiagorbunova.eu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+          <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="link-copy">
+          <span class="link-title">Email</span>
+          <span class="link-detail">info@nataliiagorbunova.eu</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+
+    <footer>With love, Lumi Pearl Line</footer>
+  </main>
+</body>
+</html>
