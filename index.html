@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ed">
-  <title>Lumi Pearl Line — Find us</title>
+  <meta name="theme-color" content="#f4f7f8">
+  <title>Lumi — Contatti</title>
   <style>
     :root {
       color-scheme: light;
-      --ink: #342d2a;
-      --muted: #817772;
-      --paper: #f7f3ed;
-      --card: rgba(255, 255, 255, 0.72);
-      --line: rgba(77, 62, 53, 0.12);
-      --accent: #a87968;
+      --ink: #2f3a3d;
+      --muted: #7d8b8e;
+      --paper: #f4f7f8;
+      --card: rgba(255, 255, 255, 0.78);
+      --line: rgba(65, 91, 96, 0.12);
+      --accent: #7498a0;
     }
 
     * { box-sizing: border-box; }
@@ -26,8 +26,8 @@
       place-items: center;
       color: var(--ink);
       background:
-        radial-gradient(ellipse at 18% 12%, rgba(255,255,255,.9), transparent 38%),
-        radial-gradient(ellipse at 88% 82%, rgba(222,207,191,.45), transparent 34%),
+        radial-gradient(ellipse at 18% 12%, rgba(255,255,255,.95), transparent 38%),
+        radial-gradient(ellipse at 88% 82%, rgba(190,215,220,.38), transparent 34%),
         var(--paper);
       font-family: Georgia, "Times New Roman", serif;
     }
@@ -37,25 +37,23 @@
       text-align: center;
     }
 
-    .mark {
-      width: 104px;
-      height: 104px;
-      margin: 0 auto 22px;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(168, 121, 104, .35);
+    .profile {
+      width: 116px;
+      height: 116px;
+      margin: 0 auto 20px;
+      padding: 5px;
+      border: 1px solid rgba(116,152,160,.32);
       border-radius: 50%;
-      background: linear-gradient(145deg, #fff 8%, #eee4d8 52%, #d7c3b2);
-      box-shadow: 0 12px 35px rgba(89, 67, 53, .12), inset 0 2px 8px #fff;
+      background: #fff;
+      box-shadow: 0 12px 35px rgba(65,91,96,.14);
     }
 
-    .pearl {
-      width: 54px;
-      height: 54px;
+    .profile img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
       border-radius: 50%;
-      background:
-        radial-gradient(circle at 34% 27%, #fff 0 5%, #fff9ee 18%, #e8dccb 53%, #cbb8a4 78%, #f8f2e9 100%);
-      box-shadow: inset -5px -7px 12px rgba(113, 86, 66, .16), 0 3px 8px rgba(91, 69, 54, .12);
     }
 
     .eyebrow {
@@ -73,10 +71,11 @@
       letter-spacing: -.035em;
     }
 
-    .handle {
-      margin: 9px 0 0;
+    .bio {
+      max-width: 330px;
+      margin: 10px auto 0;
       color: var(--muted);
-      font: 13px/1.5 Arial, sans-serif;
+      font: 13px/1.6 Arial, sans-serif;
     }
 
     .rule {
@@ -104,19 +103,19 @@
       border: 1px solid var(--line);
       border-radius: 14px;
       background: var(--card);
-      box-shadow: 0 5px 16px rgba(69, 53, 43, .035);
+      box-shadow: 0 5px 16px rgba(65,91,96,.035);
       backdrop-filter: blur(8px);
       transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
     }
 
     .link:hover {
       transform: translateY(-2px);
-      border-color: rgba(168, 121, 104, .45);
-      box-shadow: 0 10px 24px rgba(69, 53, 43, .09);
+      border-color: rgba(116,152,160,.45);
+      box-shadow: 0 10px 24px rgba(65,91,96,.09);
     }
 
     .link:focus-visible {
-      outline: 3px solid rgba(168, 121, 104, .45);
+      outline: 3px solid rgba(116,152,160,.45);
       outline-offset: 3px;
     }
 
@@ -142,13 +141,13 @@
     }
 
     .arrow {
-      color: #a99a8f;
+      color: #98a7a9;
       font: 20px/1 Arial, sans-serif;
     }
 
     footer {
       margin-top: 30px;
-      color: #9a8d83;
+      color: #98a6a8;
       font: 10px/1.5 Arial, sans-serif;
       letter-spacing: .16em;
       text-transform: uppercase;
@@ -156,7 +155,6 @@
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
-        scroll-behavior: auto !important;
         transition-duration: .01ms !important;
       }
     }
@@ -164,15 +162,18 @@
 </head>
 <body>
   <main>
-    <div class="mark" aria-hidden="true"><div class="pearl"></div></div>
+    <div class="profile">
+      <!-- Replace this URL with the hosted location of your image -->
+      <img src="liumi-gatto.jpg" alt="Gattino bianco">
+    </div>
 
-    <p class="eyebrow">A little pearl of light</p>
-    <h1>Lumi Pearl Line</h1>
-    <p class="handle">@liumi_pearl_line</p>
+    <p class="eyebrow">Amici a quattro zampe</p>
+    <h1>Liumi</h1>
+    <p class="bio">Dedicato ai gatti, alle coccole e alle piccole dolci notti.</p>
 
     <div class="rule" aria-hidden="true"></div>
 
-    <nav class="links" aria-label="Contact and social links">
+    <nav class="links" aria-label="Contatti e profili social">
       <a class="link"
          href="https://www.instagram.com/liumi_pearl_line?utm_source=qr&amp;jplx=Mmc3bjZlbmF4Y201"
          target="_blank" rel="noopener noreferrer">
@@ -183,7 +184,7 @@
         </svg>
         <span class="link-copy">
           <span class="link-title">Instagram</span>
-          <span class="link-detail">Follow along</span>
+          <span class="link-detail">Seguimi su Instagram</span>
         </span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
@@ -215,7 +216,7 @@
       </a>
     </nav>
 
-    <footer>With love, Lumi Pearl Line</footer>
+    <footer>Con amore, Liumi</footer>
   </main>
 </body>
 </html>
